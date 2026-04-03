@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Environments
+.venv/
+venv/
+
+# App Temporary folders
+.tmp_*/
+temp_*/
+
+# System files
+.DS_Store
+.vscode/
+.idea/
