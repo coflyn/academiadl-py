@@ -19,6 +19,10 @@ This tool is intended for personal archival of papers you already have legal acc
 ### Key Features
 
 - **Smart Loading**: Automatically detects and loads every page, skipping annoying banners.
+- **Auto-Organized Output**: Downloaded PDFs are neatly saved into the `output/` folder by default.
+- **Safe Naming**: Automatically sanitizes filenames so they work flawlessly across Windows, Mac, and Linux.
+- **Reliable Cleanup**: Temporary files are handled safely and automatically cleaned up, even if you stop the script midway.
+- **Pick Pages**: Download the whole paper or just specific pages (e.g., `1-10`).
 - **Auto-Retry**: Tries again if a page is slow to load for perfect captures.
 - **High Quality**: Captures pages in HD for better reading and printing.
 - **Join PDF**: Combines all captured pages into a single, clean PDF file.
@@ -50,6 +54,8 @@ Simply run the script with the document link:
 
 ```bash
 python main.py "ACADEMIA_URL"
+or
+python main.py <enter>
 ```
 
 **Custom Settings:**

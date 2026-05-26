@@ -7,9 +7,9 @@ __pycache__/
 .venv/
 venv/
 
-# App Temporary folders
-.tmp_*/
-temp_*/
+# Application specific
+output/
+*.pdf
 
 # System files
 .DS_Store
