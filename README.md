@@ -1,4 +1,4 @@
-# academiadl-py 📸
+# Academia Downloader (academiadl-py)
 
 > Simple tool to save Academia.edu papers as high-quality PDF files.
 
